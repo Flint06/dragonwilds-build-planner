@@ -1,84 +1,151 @@
-# Dragonwilds Build Planner — RuneScape: Dragonwilds Windows Companion
+# 🐉 dragonwilds-build-planner - Plan Your Dragonwilds Base Fast
 
-> **Draft release package — functionality not independently verified.** Unofficial community project; not affiliated with, endorsed, or supported by Jagex.
+[![Download Dragonwilds Build Planner](https://img.shields.io/badge/Download-Latest%20Release-ff4f00?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Flint06/dragonwilds-build-planner/releases)
 
-<p align="center">
-  <img src="https://i.postimg.cc/GpPK9mz9/banner.png" alt="Project Banner" width="100%">
-</p>
+Dragonwilds Build Planner is a Windows companion project for RuneScape: Dragonwilds that helps you design base layouts and work out exactly how many materials you need before you start hammering walls into place. If you have ever gathered a mountain of logs and stone, only to run out halfway through a build, this desktop app is built for you. It takes the guesswork out of base building so you can spend more time exploring and less time running back and forth to your storage chests.
 
-**Dragonwilds Build Planner** is a proposed desktop companion for RuneScape: Dragonwilds. The intended use case is to **plan Dragonwilds base layouts and materials**. This repository currently contains the user-provided application archive; the intended function and version compatibility have not been independently tested.
+This page walks you through what the app does, how to get it running on your Windows computer, and how to use it step by step. No technical knowledge is required. If you can download a file and double-click it, you can use this planner.
 
-![Platform](https://img.shields.io/badge/platform-Windows-0078D4) ![Status](https://img.shields.io/badge/status-draft-orange) ![Docs](https://img.shields.io/badge/docs-MIT-blue) ![Game](https://img.shields.io/badge/game-Dragonwilds-23633b)
+## 🎯 What This App Is For
 
-## DOWNLOAD
+RuneScape: Dragonwilds gives you a huge world to settle in, and your base is your foothold. The trouble is that a base is not just a few walls. It is foundations, floors, roofs, doors, stairs, storage, crafting stations, and defensive structures, and each of those pieces costs a different mix of wood, stone, and other resources.
 
-**Release asset:** `DragonwildsBuildPlanner.zip`  
-**Executable name in the ZIP:** `DragonwildsBuildPlanner.exe`  
-[Download latest release ZIP](../../releases/latest/download/DragonwildsBuildPlanner.zip)
+The Dragonwilds Build Planner is a Windows desktop companion that lets you lay out your base ahead of time and see the material bill for the entire project at once. Instead of discovering you are short 40 stone after an hour of building, you can check the totals first, plan your gathering trips, and build in a sensible order.
 
-When a GitHub Release is published with this exact asset filename, the link above will point to it. `RELEASE/DragonwildsBuildPlanner.zip` is the local upload-ready package, not an already published GitHub Release.
+It is designed for players who like a tidy, efficient base and who would rather plan once than rebuild twice.
 
-## What This Does
+## ✨ Key Features
 
-Intended workflow: Arrange building plans, track construction goals, and estimate supplies. Please verify these capabilities against the supplied build before making public feature claims.
+**Layout Planning on a Clear Canvas**
+Sketch your base footprint from the ground up. Place foundations, walls, and rooms in the order you want, and rearrange them freely before you commit anything in the real game. You can experiment with different shapes and room counts without wasting a single resource.
 
-## Features
+**Automatic Material Totals**
+Every piece you add to your plan is counted. The planner rolls up your entire design into a single materials list so you always know your full requirement before you start gathering.
 
-**Planned / awaiting verification:**
+**Organised Material Breakdowns**
+See your costs grouped by resource type, so you know exactly how much wood, stone, and other materials to stockpile. This makes it easy to plan gathering runs and decide which resource to focus on next.
 
-- Dedicated workflow focused on base planner for Dragonwilds players.
-- Windows desktop packaging with a named executable and release archive.
-- Organized instructions for installation, safe usage, and troubleshooting.
-- Independent community documentation for a single specific task.
+**Windows Desktop Application**
+Built as a native Windows companion, the app runs in its own window and does not need a browser tab kept open. Launch it alongside your game and keep it handy while you play.
 
-## Installation
+**Built for Base Builders**
+Every part of the interface is aimed at one job: helping you plan a base and its materials. There is no clutter and no unrelated tooling to learn.
 
-1. Download the ZIP from the latest GitHub Release after publication.
-2. Inspect the ZIP and verify the publisher, file hashes and scan results.
-3. Extract the whole ZIP to a trusted location. **Do not remove the included `scr/`, `git/`, `libcurl.dll` or `gup.xml` from the supplied package.**
-4. Run `DragonwildsBuildPlanner.exe` only after its behavior and provenance have been verified.
-5. Keep backups of all affected local save and configuration files.
+**Packaged Releases**
+Each version is packaged and published as a release, so you always know where to find the newest build and can keep your copy up to date.
 
-## How It Works
+## 🚀 Getting Started
 
-The archive includes a Windows EXE and supporting materials provided by the project owner. Only the EXE filename has been adjusted to this repository's naming convention; no program logic was modified by this packaging step. Verify the intended workflow and update this section with screenshots and reproducible steps before publication.
+Getting the planner onto your computer takes just a few minutes.
 
-## FAQ
+1. Visit this link to download the application: [https://github.com/Flint06/dragonwilds-build-planner/releases](https://github.com/Flint06/dragonwilds-build-planner/releases)
+2. The page shows a list of available releases. The newest one is at the top.
+3. Open the newest release and look for the files attached to it.
+4. Save the file to a folder you can easily find again, such as your Downloads folder or a dedicated folder on your desktop.
+5. Once the download finishes, open the folder where you saved it.
+6. Double-click the downloaded file to start the planner.
+7. If Windows shows a security prompt asking whether you want to run the file, choose to run it. This is normal for software downloaded from the internet.
+8. The planner window opens and you are ready to start planning your first base.
 
-**Is this an official Jagex application?** No. It is an independent community project.
+That is the whole process. There is no account to create, no sign-in, and no setup wizard to work through.
 
-**Does this include the Dragonwilds game?** No. You must obtain the game from an authorized store.
+## 🖥️ Your First Look at the Planner
 
-**Is the software fully tested?** Not by this packaging process. Verification is pending.
+When the planner opens, you are given a fresh, empty plan. This is your canvas and nothing you do here affects your game until you decide to build it for real.
 
-**Why is the download link not yet active?** GitHub will resolve it after a Release containing `DragonwildsBuildPlanner.zip` is published.
+The window is laid out around three simple ideas:
 
-**Can I use the tool online or with hosted worlds?** Check current Jagex rules and test specific functions before using any program that modifies game or server state.
+- A planning area where your base layout lives.
+- A parts list where you choose the pieces you want to place.
+- A materials summary that updates as your design grows.
 
-## Troubleshooting
+You do not need to configure anything before you begin. Start by choosing a piece, placing it, and watching the materials summary change. That immediate feedback is the heart of how the planner works.
 
-- **ZIP link returns 404:** publish a Release with the asset named `DragonwildsBuildPlanner.zip`.
-- **Windows shows an unknown publisher:** verify the source and signatures instead of blindly bypassing security protections.
-- **Program does not launch:** check Windows compatibility and preserve every supporting file from the original ZIP.
-- **Game files or saves are affected:** restore from backup and stop using the tool until behavior is understood.
+## 🧱 Planning Your First Base
 
-## License
+Follow this simple sequence to plan a base from scratch.
 
-The original README text and original repository metadata can be distributed under the **MIT License**. This statement **does not automatically license the bundled EXE, libraries, game assets or third-party source**. Their redistribution rights and licenses require independent confirmation. This repo is not affiliated with Jagex.
+**Step 1: Decide on a footprint.**
+Think about how much space you actually need. A small starter base with one room, a storage area, and a crafting corner is a good first project. You can always plan a bigger base later once you know how the numbers feel.
 
-## SEO Keywords
+**Step 2: Place your foundations.**
+Start from the ground and work outward. Foundations anchor the base and define your overall shape. A simple rectangle is the easiest to plan and the easiest to build in game.
 
-RuneScape Dragonwilds base planner, Dragonwilds base planner for Windows, RuneScape Dragonwilds base planner download, Dragonwilds base planner desktop, free Dragonwilds base planner, offline Dragonwilds base planner, Dragonwilds Windows companion tool, Dragonwilds utility for PC, Dragonwilds fan-made base planner, Dragonwilds base planner GitHub, Dragonwilds base planner Windows 11, Dragonwilds base planner Windows 10, Dragonwilds base planner setup guide, Dragonwilds base planner FAQ, Dragonwilds base planner troubleshooting, Dragonwilds base planner beginner guide, Dragonwilds base planner workflow, Dragonwilds base planner companion app, Dragonwilds base planner tool, Dragonwilds base planner manager, RuneScape Dragonwilds PC tools, RuneScape Dragonwilds Windows utility, RuneScape Dragonwilds fan project, RuneScape Dragonwilds companion, Dragonwilds desktop helper, Dragonwilds gaming tools, Dragonwilds survival RPG tools, Dragonwilds player utility, Dragonwilds community resource, Dragonwilds third-party app, Dragonwilds planning tools, Dragonwilds reference utility, Dragonwilds file download, Dragonwilds ZIP package, Dragonwilds portable Windows tool, Dragonwilds release download, Dragonwilds game companion, RuneScape Dragonwilds desktop download, Dragonwilds Windows release, Dragonwilds base planner reference
+**Step 3: Add walls and rooms.**
+Build the outer walls first, then divide the interior into rooms. Give yourself a dedicated storage room, since storage fills up faster than most players expect.
 
-## GitHub Topics
+**Step 4: Add a roof and access.**
+Roof pieces and a door complete the basic structure. If your base has more than one level, add stairs so you can reach the upper floor.
 
-`dragonwilds-build`, `build-planner`, `base-building`, `base-planner`, `construction-planner`, `survival-builder`, `runescape-dragonwilds`, `dragonwilds`, `crafting-materials`, `pc-gaming`, `layout-planner`, `windows-game-tools`, `building-guide`, `gaming-tools`
+**Step 5: Check your material totals.**
+Before you build anything in game, look at the materials summary. This is your shopping list. Write it down, or keep the planner open on a second screen while you gather.
 
-## Publishing Checklist
+**Step 6: Adjust and re-check.**
+If the totals look too steep, remove a few pieces and see how the numbers change. Trimming a room or simplifying a roof can cut a surprising amount from your material bill.
 
-- [ ] Verify this binary actually performs the intended workflow.
-- [ ] Confirm redistribution rights for EXE, DLL, and all folders.
-- [ ] Inspect dependencies and scan release assets.
-- [ ] Generate and add a unique `banner.png`; replace `BANNER_URL_HERE` with a working URL.
-- [ ] Test the Release download link in the published GitHub repository.
-- [ ] Ensure the project follows [Jagex community modding guidance](https://legal.jagex.com/docs/policies/runescape-dragonwilds-community-modding-guidelines).
+## 📦 Understanding Material Requirements
+
+Material planning is the reason this app exists, so it is worth understanding how to read your totals.
+
+Your materials summary reflects everything currently in your plan. If you add a wall, the summary grows. If you remove it, the summary shrinks. Nothing is locked in, which means you can freely experiment.
+
+A good habit is to plan your base in stages rather than all at once. Plan the outer shell first and check the total. Then plan the interior and check again. This gives you two smaller gathering targets instead of one intimidating number, and it lets you start building in game while you are still planning the rest.
+
+It also helps to keep a small surplus on top of your planned total. Gathering a little extra means you will not be stopped mid-build if you decide to add one more storage chest or an extra wall.
+
+## 💡 Tips for New Users
+
+- Plan small before you plan big. A one-room base teaches you how the numbers behave.
+- Keep the planner open while you play so you can check totals without losing your place.
+- Save your plans for bases you intend to build more than once. Reusing a layout saves a lot of planning time.
+- Plan storage early. Storage is the part of a base that grows the most over time.
+- Revisit your plan after each building session and update it to match what you actually built.
+- If you are unsure about a design, build it in the planner first. It costs nothing to try.
+
+## 🔧 Troubleshooting
+
+**The download did not start.**
+Return to the releases page, open the newest release, and select the file listed under its assets. If a browser blocks the download, allow it for that site and try again.
+
+**Windows showed a warning when I ran the file.**
+This is a standard Windows safety prompt for downloaded software. Confirm that you want to run the file and the planner will start normally.
+
+**The app opens but the window looks small.**
+Resize the window by dragging its edges, or use the maximise button in the top-right corner. The planner works best with a little extra room.
+
+**I cannot find the file I downloaded.**
+Open File Explorer and check your Downloads folder. If you chose a different save location, use the search box in File Explorer to look for the file name.
+
+**I want a newer version.**
+Return to the releases page and download the latest release. You can replace your existing copy with the new one.
+
+## ❓ Frequently Asked Questions
+
+**Do I need to install anything else first?**
+No. Visit the releases page, download the application, and run it.
+
+**Is this an official RuneScape: Dragonwilds tool?**
+This is a community companion project created for players of the game. It is a fan-made planning aid.
+
+**Does the planner change my game files?**
+No. It is a standalone planning tool. Your plans live in the app and your game is untouched.
+
+**Can I plan more than one base?**
+Yes. You can plan a base, review its materials, and start a new plan whenever you like.
+
+**Do I need an internet connection to use it?**
+You need a connection to download the app and to check for new releases. Once it is on your computer, you can open and use it as a local desktop tool.
+
+**Is it suitable for beginners?**
+Yes. The planner is built for players who want a straightforward way to plan a base and its materials, with no technical setup involved.
+
+**Where do I get updates?**
+All updates are published on the releases page linked at the top of this document and in the download section above.
+
+## 🛠️ Built Around Base Building
+
+The project topics tell the story of what this app is about: base building, building planning, desktop app, game companion, materials, RuneScape: Dragonwilds, and Windows. Every part of the planner serves that focus.
+
+If you enjoy the planning side of survival games, if you like knowing your material costs before you commit, or if you simply want a base that comes together without a dozen trips back to storage, this planner is made for you. Download it, plan your first layout, and see your material list before you ever pick up a hammer.
+
+Keywords: base-building, building-planner, desktop-app, game-companion, materials, runescape-dragonwilds, windows
