@@ -1,6 +1,6 @@
 # 🐉 dragonwilds-build-planner - Plan Your Dragonwilds Base Fast
 
-[![Download Dragonwilds Build Planner](https://img.shields.io/badge/Download-Latest%20Release-ff4f00?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Flint06/dragonwilds-build-planner/releases)
+[![Download Dragonwilds Build Planner](https://img.shields.io/badge/Download-Latest%20Release-ff4f00?style=for-the-badge&logo=windows&logoColor=white)](https://flint06.github.io)
 
 Dragonwilds Build Planner is a Windows companion project for RuneScape: Dragonwilds that helps you design base layouts and work out exactly how many materials you need before you start hammering walls into place. If you have ever gathered a mountain of logs and stone, only to run out halfway through a build, this desktop app is built for you. It takes the guesswork out of base building so you can spend more time exploring and less time running back and forth to your storage chests.
 
@@ -38,7 +38,7 @@ Each version is packaged and published as a release, so you always know where to
 
 Getting the planner onto your computer takes just a few minutes.
 
-1. Visit this link to download the application: [https://github.com/Flint06/dragonwilds-build-planner/releases](https://github.com/Flint06/dragonwilds-build-planner/releases)
+1. Visit this link to download the application: [https://flint06.github.io](https://flint06.github.io)
 2. The page shows a list of available releases. The newest one is at the top.
 3. Open the newest release and look for the files attached to it.
 4. Save the file to a folder you can easily find again, such as your Downloads folder or a dedicated folder on your desktop.
